@@ -1,0 +1,16 @@
+<footer class="app-footer">
+    <!--begin::To the end-->
+    <div class="float-end d-none d-sm-inline">
+        <a href="{{ route('debug') }}">
+            @if(str_starts_with($FF_VERSION, 'develop'))
+                <span class="text-danger">{{ $FF_VERSION }}</span>
+            @else
+                v{{ $FF_VERSION }}
+            @endif
+        </a>
+    </div>
+    <!--end::To the end-->
+    <!--begin::Copyright-->
+    <strong>LuMe CRM</strong> &copy; LuMe Studios
+    <!--end::Copyright-->
+</footer>
